@@ -1,0 +1,20 @@
+Epoch 01: train=0.9408 val=0.7538
+Epoch 02: train=0.7272 val=0.7090
+Epoch 03: train=0.6916 val=0.6929
+Epoch 04: train=0.6335 val=0.5719
+Epoch 05: train=0.5126 val=0.4102
+Epoch 06: train=0.3733 val=0.2520
+Epoch 07: train=0.2080 val=0.1425
+Epoch 08: train=0.1107 val=0.0888
+Epoch 09: train=0.0518 val=0.0370
+Epoch 10: train=0.0326 val=0.0292
+Epoch 11: train=0.0193 val=0.0213
+Epoch 12: train=0.0161 val=0.0241
+Epoch 13: train=0.0148 val=0.0134
+Epoch 14: train=0.0101 val=0.0106
+Epoch 15: train=0.0079 val=0.0089
+Test classification accuracy: 1.0000
+Mean IoU: 0.7696
+IoU >= 0.5: 0.9850
+Correct class and IoU >= 0.5: 0.9850
+Confusion matrix (actual rows): [[97, 0], [0, 103]]
